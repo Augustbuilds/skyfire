@@ -1,0 +1,19 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Skyfire",
+  "title": "Island Dogfight",
+  "prompt": {
+    "format": "Realistic 3D jet flight game in the browser, Three.js with PBR, 16:9, runs offline",
+    "scene": "An F-14 hunts a wave of MiG-29s between the island's peaks; tracers, missile trails and a mid-air explosion hang against the clouds.",
+    "gameplay": "waves of AI MiG-29s 5 to 8 km ahead; M61 gun with tracers, IR missiles with a lock tone, flares against incoming missiles; HUD arrows and radar; respawn after four seconds",
+    "look": "green HUD symbology over a photoreal sky, smoke trails, flares and explosions lit by the sun",
+    "sound": "positional 3D audio with Doppler for enemy jets; explosions delayed by the speed of sound",
+    "avoid": [
+      "cartoon or low-poly look",
+      "flat untextured terrain",
+      "loading screens or sign-ups",
+      "external downloads at runtime"
+    ]
+  }
+}

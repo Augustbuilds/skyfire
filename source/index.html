@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SKYFIRE — Three.js Jet Combat</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <canvas id="hud"></canvas>
+
+  <div id="loading" class="screen">
+    <div class="brand">SKY<span>FIRE</span></div>
+    <div class="bar"><div id="loadbar"></div></div>
+    <div id="loadtext">Loading…</div>
+  </div>
+
+  <div id="start" class="screen hidden">
+    <div class="brand">SKY<span>FIRE</span></div>
+    <div class="tag">Fly. Explore. Dogfight.</div>
+    <div class="row">
+      <label>Aircraft
+        <select id="sel-plane">
+          <option value="f14">F-14 Tomcat "Jolly Rogers"</option>
+          <option value="f22">F-22 Raptor</option>
+        </select>
+      </label>
+      <label>Quality
+        <select id="sel-quality">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high" selected>High</option>
+          <option value="ultra">Ultra</option>
+        </select>
+      </label>
+      <label>Enemies
+        <select id="sel-enemies">
+          <option value="2">2</option>
+          <option value="4" selected>4</option>
+          <option value="6">6</option>
+          <option value="0">0 (free flight)</option>
+        </select>
+      </label>
+    </div>
+    <button id="btn-start">CLICK TO FLY</button>
+    <div class="keys">
+      <b>W/S</b> pitch · <b>A/D</b> roll · <b>Q/E</b> yaw · <b>Shift/Ctrl</b> throttle (<b>Tab</b> afterburner) ·
+      <b>Space</b> guns · <b>F</b> missile · <b>X</b> flares · <b>C</b> camera · <b>V</b> next cinematic shot ·
+      <b>H</b> hide HUD · <b>M</b> mute · <b>Esc/P</b> pause
+    </div>
+  </div>
+
+  <div id="pause" class="screen hidden">
+    <div class="brand small">PAUSED</div>
+    <div class="panel">
+      <label>Quality
+        <select id="pause-quality">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+          <option value="ultra">Ultra</option>
+        </select>
+      </label>
+      <label>Master volume <input id="vol" type="range" min="0" max="1" step="0.01" /></label>
+      <label><input id="invert" type="checkbox" /> Invert pitch (W = pull up)</label>
+      <label><input id="mouse" type="checkbox" /> Mouse flight (pointer lock)</label>
+      <label><input id="fps" type="checkbox" /> Show FPS</label>
+    </div>
+    <button id="btn-resume">RESUME</button>
+  </div>
+
+  <div id="fpsbox" class="hidden"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

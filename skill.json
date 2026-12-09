@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "skyfire",
+  "title": "Skyfire",
+  "status": "published",
+  "group": "Games",
+  "category": "Flight combat",
+  "medium": "Three.js · Vite",
+  "description": "A realistic jet flight and dogfight game over a 44 km island, with PBR jets, a living sky and synthesised sound.",
+  "aspect": [
+    1600,
+    900
+  ],
+  "cover": {
+    "example": "f14-tomcat"
+  },
+  "play": {
+    "dir": "source",
+    "build": "npm ci && npm run build",
+    "output": "dist"
+  },
+  "examples": [
+    {
+      "id": "f14-tomcat",
+      "note": "An F-14 climbs on afterburner over the island's peaks."
+    },
+    {
+      "id": "island-dogfight",
+      "note": "A MiG-29 wave meets guns, missiles and flares between the mountains."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "skyfire-threejs-flight-game",
+  "version": "1.0.0",
+  "description": "SKYFIRE - realistic Three.js jet flight & dogfight game",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "serve": "node tools/serve.mjs",
+    "prepare-models": "node tools/prepare-models.mjs",
+    "screenshots": "node tools/screenshots.mjs",
+    "build:serve": "vite build && node tools/serve.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.181.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.19"
+  }
+}

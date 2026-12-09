@@ -1,0 +1,19 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Skyfire",
+  "title": "F-14 Tomcat",
+  "prompt": {
+    "format": "Realistic 3D jet flight game in the browser, Three.js with PBR, 16:9, runs offline",
+    "scene": "An F-14 Tomcat in Jolly Rogers livery climbs on afterburner over a 44 by 44 km island of green ridges, snow-capped peaks, lakes and ocean under towering cumulus clouds.",
+    "gameplay": "Free flight with throttle, pitch, roll and yaw; chase, cockpit, cinematic and orbit cameras; autopilot and slow motion for recording",
+    "look": "physically based materials, an HDR sky, soft atmospheric haze, volumetric-looking clouds, heat shimmer and afterburner glow",
+    "sound": "synthesised live with WebAudio: engine whine that follows the throttle, afterburner roar, wind and buffet",
+    "avoid": [
+      "cartoon or low-poly look",
+      "flat untextured terrain",
+      "loading screens or sign-ups",
+      "external downloads at runtime"
+    ]
+  }
+}

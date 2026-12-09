@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif; color: #fff; }
+#app canvas { display: block; width: 100vw; height: 100vh; }
+#hud { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 5; }
+.screen { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+  background: radial-gradient(ellipse at center, rgba(10,20,30,0.55) 0%, rgba(0,0,0,0.85) 100%); backdrop-filter: blur(3px); }
+#loading { background: #05080c; }
+.hidden { display: none !important; }
+.brand { font-size: 88px; font-weight: 900; letter-spacing: 18px; text-shadow: 0 0 40px rgba(255,140,40,0.35); }
+.brand span { color: #ff8a1e; }
+.brand.small { font-size: 48px; letter-spacing: 12px; }
+.tag { font-size: 18px; letter-spacing: 8px; opacity: 0.8; text-transform: uppercase; }
+.bar { width: 420px; height: 4px; background: rgba(255,255,255,0.12); border-radius: 2px; overflow: hidden; }
+#loadbar { width: 0%; height: 100%; background: linear-gradient(90deg, #ff8a1e, #ffd27a); transition: width 0.2s; }
+#loadtext { font-size: 13px; letter-spacing: 3px; opacity: 0.6; text-transform: uppercase; }
+.row, .panel { display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
+.panel { flex-direction: column; background: rgba(0,0,0,0.45); padding: 22px 28px; border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; min-width: 380px; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; opacity: 0.9; }
+.panel label { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; }
+select, input[type=range] { background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; padding: 8px 10px; font-size: 14px; }
+select option { background: #111; }
+button { background: #ff8a1e; color: #000; border: 0; font-weight: 800; letter-spacing: 6px; font-size: 18px; padding: 16px 44px; border-radius: 6px; cursor: pointer; box-shadow: 0 0 30px rgba(255,138,30,0.4); }
+button:hover { background: #ffa54d; }
+.keys { max-width: 900px; text-align: center; font-size: 13px; line-height: 1.9; opacity: 0.75; }
+.keys b { background: rgba(255,255,255,0.12); padding: 1px 6px; border-radius: 3px; font-weight: 600; }
+#fpsbox { position: fixed; top: 8px; right: 10px; z-index: 6; font: 12px monospace; color: #9f9; background: rgba(0,0,0,0.4); padding: 3px 6px; border-radius: 3px; }
