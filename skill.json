@@ -16,7 +16,7 @@
   },
   "play": {
     "dir": "source",
-    "build": "npm ci && npm run build",
+    "build": "npm ci --include=dev && npm run build",
     "output": "dist"
   },
   "examples": [
