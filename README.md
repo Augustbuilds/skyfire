@@ -53,7 +53,7 @@ Full list: [source/CREDITS.md](source/CREDITS.md). If you publish footage, credi
 
 The full table is in [source/README.md](source/README.md).
 
-To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../skyfire --list`.
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustbuilds/innocrafted-render): `node render.mjs ../skyfire --list`.
 
 ## Use the skill
 
